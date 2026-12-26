@@ -1,8 +1,8 @@
 # The Lie Before Coffee
 
 ![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba.svg)
-![submissions](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/submissions.svg)
-![score](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/score.svg)
+![Rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/rayarvan77/morning-lie-one-sentence-7529bdba/rank.svg)
+![Reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/rayarvan77/morning-lie-one-sentence-7529bdba/reward.svg)
 
 One sentence, written for [make.fun](https://make.fun) at
 https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba
